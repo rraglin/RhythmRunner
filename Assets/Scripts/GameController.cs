@@ -8,9 +8,9 @@ using UnityEngine.Events;
 public class GameController : MonoBehaviour
 {
     
-    private float _BPM;
-    private AudioSource _audioSource;
-    private Intervals[] _intervals;
+    [SerializeField] private float _BPM;
+    [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private Intervals[] _intervals;
 
     void Update()
     {
@@ -26,7 +26,7 @@ public class GameController : MonoBehaviour
     {
 
         private float _steps;
-        private UnityEvent _trigger;
+        [SerializeField] private UnityEvent _trigger;
         private int _lastInterval;
         public float GetintervalLength (float BPM) 
         {
