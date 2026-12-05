@@ -1,0 +1,499 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 839efc58d8c798945ba8fb8914918f31, type: 3}
+  m_Name: Unused1
+  m_EditorClassIdentifier: Assembly-CSharp::Beatmap
+  songName: Unused1
+  song: {fileID: 8300000, guid: f6e3bbdbf82600046b79f994ce6a19ff, type: 3}
+  BPM: 82.5
+  beatOffset: 0
+  notes:
+  - beat: 2
+    lane: 0
+    duration: 0
+  - beat: 3
+    lane: 0
+    duration: 1
+  - beat: 4
+    lane: 1
+    duration: 0
+  - beat: 5
+    lane: 0
+    duration: 0
+  - beat: 5.5
+    lane: 1
+    duration: 0
+  - beat: 6
+    lane: 0
+    duration: 0
+  - beat: 6.5
+    lane: 1
+    duration: 0
+  - beat: 7
+    lane: 0
+    duration: 0
+  - beat: 7.5
+    lane: 1
+    duration: 0
+  - beat: 8
+    lane: 0
+    duration: 0
+  - beat: 8.5
+    lane: 1
+    duration: 0
+  - beat: 9
+    lane: 0
+    duration: 0
+  - beat: 9.5
+    lane: 1
+    duration: 0
+  - beat: 10
+    lane: 0
+    duration: 0
+  - beat: 10.5
+    lane: 1
+    duration: 0
+  - beat: 11
+    lane: 0
+    duration: 0
+  - beat: 11.5
+    lane: 1
+    duration: 0
+  - beat: 12
+    lane: 0
+    duration: 0
+  - beat: 12
+    lane: 1
+    duration: 0
+  - beat: 12.5
+    lane: 1
+    duration: 0
+  - beat: 13
+    lane: 0
+    duration: 0
+  - beat: 13.5
+    lane: 1
+    duration: 0
+  - beat: 14
+    lane: 0
+    duration: 0
+  - beat: 14.5
+    lane: 1
+    duration: 0
+  - beat: 15
+    lane: 0
+    duration: 0
+  - beat: 15.5
+    lane: 1
+    duration: 0
+  - beat: 16
+    lane: 0
+    duration: 0
+  - beat: 16.5
+    lane: 1
+    duration: 0
+  - beat: 17
+    lane: 1
+    duration: 2
+  - beat: 17.5
+    lane: 0
+    duration: 0
+  - beat: 18
+    lane: 0
+    duration: 0
+  - beat: 18.5
+    lane: 0
+    duration: 0
+  - beat: 19
+    lane: 0
+    duration: 0
+  - beat: 20
+    lane: 1
+    duration: 0
+  - beat: 21
+    lane: 0
+    duration: 2
+  - beat: 22
+    lane: 1
+    duration: 0
+  - beat: 23
+    lane: 1
+    duration: 0
+  - beat: 23.5
+    lane: 0
+    duration: 0
+  - beat: 24
+    lane: 1
+    duration: 0
+  - beat: 24.5
+    lane: 0
+    duration: 0
+  - beat: 25
+    lane: 1
+    duration: 0
+  - beat: 25.5
+    lane: 0
+    duration: 0
+  - beat: 26
+    lane: 1
+    duration: 1.5
+  - beat: 26.5
+    lane: 0
+    duration: 0
+  - beat: 27
+    lane: 0
+    duration: 0
+  - beat: 27.5
+    lane: 0
+    duration: 0
+  - beat: 28
+    lane: 1
+    duration: 0
+  - beat: 28.25
+    lane: 0
+    duration: 0
+  - beat: 28.5
+    lane: 1
+    duration: 0
+  - beat: 28.75
+    lane: 0
+    duration: 0
+  - beat: 29
+    lane: 1
+    duration: 0
+  - beat: 29.25
+    lane: 0
+    duration: 0
+  - beat: 29.5
+    lane: 1
+    duration: 0
+  - beat: 29.75
+    lane: 0
+    duration: 0
+  - beat: 30
+    lane: 0
+    duration: 0
+  - beat: 30
+    lane: 1
+    duration: 0
+  - beat: 30.25
+    lane: 0
+    duration: 0
+  - beat: 30.5
+    lane: 1
+    duration: 0
+  - beat: 30.75
+    lane: 0
+    duration: 0
+  - beat: 31
+    lane: 1
+    duration: 0
+  - beat: 31.5
+    lane: 0
+    duration: 0
+  - beat: 32
+    lane: 0
+    duration: 0
+  - beat: 32
+    lane: 1
+    duration: 0
+  - beat: 32.25
+    lane: 0
+    duration: 0
+  - beat: 32.5
+    lane: 1
+    duration: 0
+  - beat: 32.75
+    lane: 0
+    duration: 0
+  - beat: 33
+    lane: 1
+    duration: 0
+  - beat: 33.25
+    lane: 0
+    duration: 0
+  - beat: 33.5
+    lane: 1
+    duration: 0
+  - beat: 33.75
+    lane: 0
+    duration: 0
+  - beat: 34
+    lane: 0
+    duration: 2
+  - beat: 34.25
+    lane: 1
+    duration: 0
+  - beat: 34.5
+    lane: 1
+    duration: 0
+  - beat: 35
+    lane: 1
+    duration: 0
+  - beat: 35.5
+    lane: 1
+    duration: 0
+  - beat: 36
+    lane: 1
+    duration: 0
+  - beat: 37
+    lane: 0
+    duration: 0
+  - beat: 38
+    lane: 1
+    duration: 3
+  - beat: 40
+    lane: 0
+    duration: 0
+  - beat: 42
+    lane: 0
+    duration: 3
+  - beat: 44
+    lane: 1
+    duration: 0
+  - beat: 46
+    lane: 1
+    duration: 2
+  - beat: 48
+    lane: 0
+    duration: 0
+  - beat: 49
+    lane: 0
+    duration: 2
+  - beat: 50
+    lane: 1
+    duration: 0
+  - beat: 51
+    lane: 1
+    duration: 0
+  - beat: 52
+    lane: 0
+    duration: 0
+  - beat: 52.5
+    lane: 1
+    duration: 0
+  - beat: 53
+    lane: 0
+    duration: 0
+  - beat: 53.5
+    lane: 1
+    duration: 0
+  - beat: 54
+    lane: 0
+    duration: 0
+  - beat: 54.5
+    lane: 1
+    duration: 0
+  - beat: 55
+    lane: 0
+    duration: 0
+  - beat: 55.5
+    lane: 1
+    duration: 0
+  - beat: 56
+    lane: 0
+    duration: 0
+  - beat: 57
+    lane: 1
+    duration: 0
+  - beat: 58
+    lane: 1
+    duration: 1.5
+  - beat: 59
+    lane: 0
+    duration: 0
+  - beat: 59.75
+    lane: 1
+    duration: 0
+  - beat: 60
+    lane: 0
+    duration: 0
+  - beat: 60.25
+    lane: 1
+    duration: 0
+  - beat: 60.5
+    lane: 0
+    duration: 0
+  - beat: 60.75
+    lane: 1
+    duration: 0
+  - beat: 61
+    lane: 0
+    duration: 0
+  - beat: 61
+    lane: 1
+    duration: 0
+  - beat: 61.25
+    lane: 1
+    duration: 0
+  - beat: 61.5
+    lane: 0
+    duration: 0
+  - beat: 61.75
+    lane: 1
+    duration: 0
+  - beat: 62
+    lane: 0
+    duration: 0
+  - beat: 62.25
+    lane: 1
+    duration: 0
+  - beat: 62.5
+    lane: 0
+    duration: 0
+  - beat: 62.75
+    lane: 1
+    duration: 0
+  - beat: 63
+    lane: 0
+    duration: 0
+  - beat: 63.25
+    lane: 1
+    duration: 0
+  - beat: 63.5
+    lane: 0
+    duration: 0
+  - beat: 63.75
+    lane: 1
+    duration: 0
+  - beat: 64
+    lane: 0
+    duration: 0
+  - beat: 64.25
+    lane: 1
+    duration: 0
+  - beat: 64.5
+    lane: 0
+    duration: 0
+  - beat: 64.75
+    lane: 1
+    duration: 0
+  - beat: 65
+    lane: 0
+    duration: 0
+  - beat: 65.25
+    lane: 1
+    duration: 0
+  - beat: 65.5
+    lane: 0
+    duration: 0
+  - beat: 65.75
+    lane: 1
+    duration: 0
+  - beat: 66
+    lane: 0
+    duration: 2
+  - beat: 66.5
+    lane: 1
+    duration: 0
+  - beat: 67
+    lane: 1
+    duration: 0
+  - beat: 67.5
+    lane: 1
+    duration: 0
+  - beat: 68
+    lane: 1
+    duration: 0
+  - beat: 69
+    lane: 0
+    duration: 0
+  - beat: 70
+    lane: 1
+    duration: 2
+  - beat: 71
+    lane: 0
+    duration: 0
+  - beat: 72
+    lane: 0
+    duration: 0
+  - beat: 73
+    lane: 1
+    duration: 0
+  - beat: 74
+    lane: 0
+    duration: 0
+  - beat: 74.5
+    lane: 1
+    duration: 0
+  - beat: 75
+    lane: 0
+    duration: 0
+  - beat: 76
+    lane: 1
+    duration: 0
+  - beat: 76.25
+    lane: 0
+    duration: 0
+  - beat: 76.5
+    lane: 1
+    duration: 0
+  - beat: 76.75
+    lane: 0
+    duration: 0
+  - beat: 77
+    lane: 1
+    duration: 0
+  - beat: 77.25
+    lane: 0
+    duration: 0
+  - beat: 77.5
+    lane: 1
+    duration: 0
+  - beat: 78
+    lane: 0
+    duration: 0
+  - beat: 78
+    lane: 1
+    duration: 0
+  - beat: 78.5
+    lane: 1
+    duration: 0
+  - beat: 79
+    lane: 0
+    duration: 0
+  - beat: 79.25
+    lane: 1
+    duration: 0
+  - beat: 79.5
+    lane: 0
+    duration: 0
+  - beat: 80
+    lane: 0
+    duration: 0
+  - beat: 80
+    lane: 1
+    duration: 0
+  - beat: 80.25
+    lane: 0
+    duration: 0
+  - beat: 80.5
+    lane: 1
+    duration: 0
+  - beat: 80.75
+    lane: 0
+    duration: 0
+  - beat: 81
+    lane: 1
+    duration: 0
+  - beat: 81.25
+    lane: 0
+    duration: 0
+  - beat: 81.5
+    lane: 1
+    duration: 0
+  - beat: 82
+    lane: 0
+    duration: 2
+  - beat: 82
+    lane: 1
+    duration: 2
